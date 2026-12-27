@@ -1,0 +1,1 @@
+{"description":"Theta Guard: deep-ITM Deribit BTC call + ETH put tranches with hard halts for the predicted.gg options race.","engines":{"node":">=22"},"name":"theta-guard-options-race","private":true,"scripts":{"bind":"node node/bind.mjs","bot":"node node/bot.mjs","check":"node --check node/bot.mjs && node --check node/bind.mjs"},"type":"module","version":"1.0.0"}
